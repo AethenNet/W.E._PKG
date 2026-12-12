@@ -36,3 +36,7 @@ OUT=build ./build.sh desk    # 桌面预览 harness
 
 - 所有处理均在本机完成，不上传文件；网络仅用于「设置 → 检查更新」查询 GitHub Releases。
 - 与 Wallpaper Engine 官方无关联；仅用于处理用户自有的壁纸包。
+
+## 许可证
+
+GPL-3.0（GNU General Public License v3.0），见 [LICENSE](LICENSE)。
