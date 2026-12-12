@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ef_paper">#FF191919</color>
+    <color name="ef_panel">#FF222222</color>
+    <color name="ef_ink">#FFEDEDED</color>
+    <color name="ef_signal">#FFFFFA00</color>
+</resources>

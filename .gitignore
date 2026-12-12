@@ -1,0 +1,9 @@
+build/
+tools/android34/
+tools/__pycache__/
+keystore.jks
+*.apk
+*.mp4
+*.log
+.DS_Store
+tools/r8.jar

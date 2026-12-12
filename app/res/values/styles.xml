@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same window style as the manifest theme, with the Endfield dark tokens applied:
+         paper window background, signal accent for carets and text selection. -->
+    <style name="EfTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ef_paper</item>
+        <item name="android:colorBackground">@color/ef_paper</item>
+        <item name="android:colorAccent">@color/ef_signal</item>
+        <item name="android:colorControlActivated">@color/ef_signal</item>
+        <item name="android:colorControlHighlight">#33FFFA00</item>
+        <item name="android:colorPrimary">#FF161616</item>
+        <item name="android:statusBarColor">@color/ef_paper</item>
+        <item name="android:navigationBarColor">@color/ef_paper</item>
+    </style>
+</resources>
